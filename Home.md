@@ -8,7 +8,7 @@
 
 ***
 
-func.
+##func.
 
 1. 학년/학기별 이수 학점 조회.
 
@@ -24,7 +24,7 @@ func.
 
 
 ***
-## MVC paatern
+## MVC pattern
 [Model](https://github.com/gim224/webReport2/wiki/Model)
 
 [View](https://github.com/gim224/webReport2/wiki/View)
