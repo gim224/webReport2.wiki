@@ -21,8 +21,10 @@
 ### registerform.jsp
 * 2017년 1학기 수강신청 페이지. 
 * 모든 폼은 비어있을 수 없다.
+
 #### failinsert.jsp
 * 수강신청 실패(이미 존재하는 교과코드..) 페이지
+
 #### successinsert.jsp
 * 수강신청 성공페이지.
 
