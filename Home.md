@@ -15,4 +15,4 @@ func.
 
 1. 수강 신청 조회.
 
-[show details](https://github.com/gim224/webReport2/wiki/detail)
+자세히 보기. -> [show details](https://github.com/gim224/webReport2/wiki/detail)
