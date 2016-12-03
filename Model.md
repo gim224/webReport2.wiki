@@ -1,6 +1,6 @@
 # Model
 
-## Subject.class
+## Subject.java
 
 
 ### 맴버변수.
