@@ -1,8 +1,7 @@
 # Model
-***
+
 ## Subject.class
 
-***
 
 ### 맴버변수.
 * 년도(year)
