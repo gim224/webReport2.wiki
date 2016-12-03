@@ -16,3 +16,7 @@ func.
 1. 수강 신청 조회.
 
 자세히 보기. -> [show details](https://github.com/gim224/webReport2/wiki/detail)
+
+[Model](https://github.com/gim224/webReport2/wiki/Model)
+[View](https://github.com/gim224/webReport2/wiki/View)
+[Controller](https://github.com/gim224/webReport2/wiki/Controller)
