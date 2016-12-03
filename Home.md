@@ -6,6 +6,7 @@
 * language : JAVA, JSP, CSS ..
 
 ***
+`a href="https://github.com/gim224/webReport2/wiki/detail"` show detail `/a`
 
 func.
 
