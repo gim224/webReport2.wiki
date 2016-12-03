@@ -5,8 +5,6 @@
 * environment : Eclipse, Spring FrameWork, MySQL
 * language : JAVA, JSP, CSS ..
 
-[show detail](https://github.com/gim224/webReport2/wiki/detail)
-
 func.
 
 1. 학년/학기별 이수 학점 조회.
@@ -17,3 +15,4 @@ func.
 
 1. 수강 신청 조회.
 
+[show details](https://github.com/gim224/webReport2/wiki/detail)
